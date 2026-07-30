@@ -1,8 +1,11 @@
 /**
  * Spaced repetition, SM-2 with the adjustments language learning needs.
  *
- * Two departures from textbook SM-2:
+ * Three departures from textbook SM-2:
  *
+ *  - An item that has never been recalled successfully is not scheduled a day
+ *    out when it is missed. It has not been forgotten, it has not been learnt,
+ *    and the session the student is currently in is where that gets fixed.
  *  - A lapse does not reset the interval to 1 day outright. Vocabulary a
  *    student has known for months and briefly blanks on does not need to be
  *    relearned from scratch, so lapsed intervals are damped rather than reset;
@@ -27,6 +30,9 @@ export interface ReviewState {
   dueAt: Date;
   lastReviewedAt: Date | null;
 }
+
+/** How long a never-yet-learnt item waits before it comes back in-session. */
+export const RELEARN_MINUTES = 10;
 
 export const MIN_EASE = 1.3;
 export const MAX_EASE = 2.8;
@@ -66,6 +72,21 @@ export function review(state: ReviewState, quality: ReviewQuality, now: Date = n
 
   if (!passed) {
     const lapses = state.lapses + 1;
+
+    // An item that has never been recalled successfully is not "forgotten" —
+    // it has not been learnt yet. Sending it away for a day would waste the
+    // session the student is in, so it comes back within it.
+    if (state.repetitions === 0) {
+      return {
+        repetitions: 0,
+        intervalDays: 0,
+        easeFactor,
+        lapses,
+        dueAt: new Date(now.getTime() + RELEARN_MINUTES * 60_000),
+        lastReviewedAt: now,
+      };
+    }
+
     // Damped relearning: keep a fraction of what was already earned, but give
     // less credit to items that keep slipping.
     const retention = Math.max(0.15, 0.5 - lapses * 0.1);

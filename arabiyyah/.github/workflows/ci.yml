@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    paths: ["arabiyyah/**"]
+  pull_request:
+    paths: ["arabiyyah/**"]
+
+defaults:
+  run:
+    working-directory: arabiyyah
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: arabiyyah/package-lock.json
+
+      - run: npm ci
+      - run: npx prisma generate
+
+      # Content is gated before code: a dangling curriculum reference means the
+      # tutor could be asked to teach something it has no source for.
+      - name: Validate curriculum
+        run: npm run curriculum:validate
+
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build

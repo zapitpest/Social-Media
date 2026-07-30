@@ -282,3 +282,26 @@ describe("summariseMastery", () => {
     });
   });
 });
+
+describe("first-encounter failures", () => {
+  it("brings a never-learnt item back within the session, not tomorrow", () => {
+    const failed = review(initialReviewState(NOW), 0, NOW);
+    // Ten minutes, not a day: the student has not forgotten it, they have not
+    // learnt it yet, and the session they are in is the place to fix that.
+    expect(failed.dueAt.getTime() - NOW.getTime()).toBeLessThan(60 * 60 * 1000);
+    expect(failed.intervalDays).toBe(0);
+  });
+
+  it("still schedules a first success a day out", () => {
+    const passed = review(initialReviewState(NOW), 5, NOW);
+    expect(passed.intervalDays).toBe(1);
+    expect(passed.dueAt.getTime()).toBeGreaterThan(review(initialReviewState(NOW), 0, NOW).dueAt.getTime());
+  });
+
+  it("does not shortcut an item that was once known", () => {
+    let state = review(initialReviewState(NOW), 5, NOW);
+    state = review(state, 5, daysLater(1));
+    const lapsed = review(state, 0, daysLater(7));
+    expect(lapsed.intervalDays).toBeGreaterThanOrEqual(1);
+  });
+});
