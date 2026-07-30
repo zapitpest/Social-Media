@@ -1,0 +1,767 @@
+{
+  "id": "aby-1.u1.l01",
+  "bookId": "aby-1",
+  "unitId": "aby-1.u1",
+  "chapter": "Unit 1, Lesson 1",
+  "slug": "greetings-and-names",
+  "order": 1,
+  "title": {
+    "arabic": "التَّحِيَّةُ وَالتَّعَارُف",
+    "english": "Greetings and Introductions"
+  },
+  "pages": { "start": 2, "end": 11 },
+  "estimatedMinutes": 35,
+  "difficulty": 1,
+  "prerequisites": [],
+  "sourceStatus": "placeholder",
+  "reviewNotes": [
+    "PLACEHOLDER CONTENT. This lesson was written to exercise the platform before the textbook was ingested.",
+    "The topic and sequence follow the published scope of Book 1 Unit 1, but the examples, dialogue and exercises are our own.",
+    "Page references are estimates and MUST be corrected against the physical copy during ingestion.",
+    "Set sourceStatus to 'draft' once transcribed, and 'verified' once a second reader has checked it."
+  ],
+  "objectives": [
+    "Greet someone in Arabic and return the greeting correctly.",
+    "Ask for and give a name.",
+    "Use أَنَا, أَنْتَ and أَنْتِ, choosing the right form for who you are speaking to.",
+    "Point something out with هَذَا and هَذِهِ.",
+    "Build a simple sentence with no verb, such as أَنَا طَالِبٌ."
+  ],
+  "introduction": [
+    "Arabic greetings come in pairs. One person offers the greeting, and the other has a set reply. Learning both halves together is the fastest way to sound natural, so every greeting in this lesson is taught with its answer.",
+    "The most important pair is السَّلَامُ عَلَيْكُمْ — 'peace be upon you' — answered with وَعَلَيْكُمُ السَّلَامُ, 'and upon you be peace'. You will hear this everywhere in the Arab world, at any time of day.",
+    "Next comes asking someone's name. Arabic changes the ending of the question depending on whether you are speaking to a man or a woman: مَا اسْمُكَ؟ to a man, مَا اسْمُكِ؟ to a woman. The answer is the same for both: اِسْمِي...",
+    "One thing that surprises new learners: Arabic has no word for 'is' in the present tense. To say 'I am a student' you simply put the two words next to each other — أَنَا طَالِبٌ, literally 'I student'. This is called a nominal sentence, and it will carry you through the whole of this unit.",
+    "Finally, you will meet هَذَا and هَذِهِ — 'this'. Arabic nouns are masculine or feminine, and the word for 'this' has to match: هَذَا أُسْتَاذٌ for a male teacher, هَذِهِ طَالِبَةٌ for a female student. Watch for the ة ending: it is the clearest signal that a word is feminine."
+  ],
+  "vocabulary": [
+    {
+      "id": "aby-1.u1.l01.v.salam",
+      "arabic": "السلام عليكم",
+      "harakat": "السَّلَامُ عَلَيْكُمْ",
+      "transliteration": "as-salāmu ʿalaykum",
+      "english": "peace be upon you (the standard greeting)",
+      "partOfSpeech": "phrase",
+      "example": {
+        "arabic": "السلام عليكم يا أستاذ",
+        "harakat": "السَّلَامُ عَلَيْكُمْ يَا أُسْتَاذُ",
+        "transliteration": "as-salāmu ʿalaykum yā ustādh",
+        "english": "Peace be upon you, teacher."
+      },
+      "related": ["aby-1.u1.l01.v.wa-alaykum"],
+      "page": { "start": 2 },
+      "tags": ["greeting"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.wa-alaykum",
+      "arabic": "وعليكم السلام",
+      "harakat": "وَعَلَيْكُمُ السَّلَامُ",
+      "transliteration": "wa-ʿalaykumu s-salām",
+      "english": "and upon you be peace (the reply)",
+      "partOfSpeech": "phrase",
+      "related": ["aby-1.u1.l01.v.salam"],
+      "page": { "start": 2 },
+      "tags": ["greeting", "reply"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.sabah-khayr",
+      "arabic": "صباح الخير",
+      "harakat": "صَبَاحُ الْخَيْرِ",
+      "transliteration": "ṣabāḥu l-khayr",
+      "english": "good morning",
+      "partOfSpeech": "phrase",
+      "related": ["aby-1.u1.l01.v.sabah-nur"],
+      "page": { "start": 3 },
+      "tags": ["greeting", "morning"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.sabah-nur",
+      "arabic": "صباح النور",
+      "harakat": "صَبَاحُ النُّورِ",
+      "transliteration": "ṣabāḥu n-nūr",
+      "english": "good morning (the reply — literally 'morning of light')",
+      "partOfSpeech": "phrase",
+      "related": ["aby-1.u1.l01.v.sabah-khayr"],
+      "page": { "start": 3 },
+      "tags": ["greeting", "reply"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.masa-khayr",
+      "arabic": "مساء الخير",
+      "harakat": "مَسَاءُ الْخَيْرِ",
+      "transliteration": "masāʾu l-khayr",
+      "english": "good evening",
+      "partOfSpeech": "phrase",
+      "related": ["aby-1.u1.l01.v.masa-nur"],
+      "page": { "start": 3 },
+      "tags": ["greeting", "evening"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.masa-nur",
+      "arabic": "مساء النور",
+      "harakat": "مَسَاءُ النُّورِ",
+      "transliteration": "masāʾu n-nūr",
+      "english": "good evening (the reply)",
+      "partOfSpeech": "phrase",
+      "related": ["aby-1.u1.l01.v.masa-khayr"],
+      "page": { "start": 3 },
+      "tags": ["greeting", "reply"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.ahlan",
+      "arabic": "أهلا وسهلا",
+      "harakat": "أَهْلًا وَسَهْلًا",
+      "transliteration": "ahlan wa-sahlan",
+      "english": "welcome",
+      "partOfSpeech": "phrase",
+      "example": {
+        "arabic": "أهلا وسهلا يا محمد",
+        "harakat": "أَهْلًا وَسَهْلًا يَا مُحَمَّدُ",
+        "transliteration": "ahlan wa-sahlan yā Muḥammad",
+        "english": "Welcome, Muhammad."
+      },
+      "related": [],
+      "page": { "start": 4 },
+      "tags": ["greeting"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.ma-ismuka",
+      "arabic": "ما اسمك",
+      "harakat": "مَا اسْمُكَ؟",
+      "transliteration": "mā smuka?",
+      "english": "what is your name? (to a man)",
+      "partOfSpeech": "phrase",
+      "example": {
+        "arabic": "ما اسمك يا أخي",
+        "harakat": "مَا اسْمُكَ يَا أَخِي؟",
+        "transliteration": "mā smuka yā akhī?",
+        "english": "What is your name, my brother?"
+      },
+      "related": ["aby-1.u1.l01.v.ismi"],
+      "page": { "start": 5 },
+      "tags": ["question", "introductions"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.ismi",
+      "arabic": "اسمي",
+      "harakat": "اِسْمِي",
+      "transliteration": "ismī",
+      "english": "my name is",
+      "partOfSpeech": "phrase",
+      "example": {
+        "arabic": "اسمي خالد",
+        "harakat": "اِسْمِي خَالِدٌ",
+        "transliteration": "ismī Khālid",
+        "english": "My name is Khalid."
+      },
+      "related": ["aby-1.u1.l01.v.ma-ismuka"],
+      "page": { "start": 5 },
+      "tags": ["introductions"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.ana",
+      "arabic": "أنا",
+      "harakat": "أَنَا",
+      "transliteration": "anā",
+      "english": "I",
+      "partOfSpeech": "pronoun",
+      "example": {
+        "arabic": "أنا طالب",
+        "harakat": "أَنَا طَالِبٌ",
+        "transliteration": "anā ṭālibun",
+        "english": "I am a student."
+      },
+      "related": ["aby-1.u1.l01.v.anta", "aby-1.u1.l01.v.anti"],
+      "page": { "start": 6 },
+      "tags": ["pronoun"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.anta",
+      "arabic": "أنت",
+      "harakat": "أَنْتَ",
+      "transliteration": "anta",
+      "english": "you (to a man)",
+      "gender": "masculine",
+      "partOfSpeech": "pronoun",
+      "example": {
+        "arabic": "أنت أستاذ",
+        "harakat": "أَنْتَ أُسْتَاذٌ",
+        "transliteration": "anta ustādhun",
+        "english": "You are a teacher."
+      },
+      "related": ["aby-1.u1.l01.v.anti"],
+      "page": { "start": 6 },
+      "tags": ["pronoun"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.anti",
+      "arabic": "أنت",
+      "harakat": "أَنْتِ",
+      "transliteration": "anti",
+      "english": "you (to a woman)",
+      "gender": "feminine",
+      "partOfSpeech": "pronoun",
+      "example": {
+        "arabic": "أنت طالبة",
+        "harakat": "أَنْتِ طَالِبَةٌ",
+        "transliteration": "anti ṭālibatun",
+        "english": "You are a student (f.)."
+      },
+      "related": ["aby-1.u1.l01.v.anta"],
+      "page": { "start": 6 },
+      "tags": ["pronoun"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.hadha",
+      "arabic": "هذا",
+      "harakat": "هَذَا",
+      "transliteration": "hādhā",
+      "english": "this (masculine)",
+      "gender": "masculine",
+      "partOfSpeech": "pronoun",
+      "example": {
+        "arabic": "هذا أستاذ",
+        "harakat": "هَذَا أُسْتَاذٌ",
+        "transliteration": "hādhā ustādhun",
+        "english": "This is a teacher."
+      },
+      "related": ["aby-1.u1.l01.v.hadhihi"],
+      "page": { "start": 7 },
+      "tags": ["demonstrative"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.hadhihi",
+      "arabic": "هذه",
+      "harakat": "هَذِهِ",
+      "transliteration": "hādhihi",
+      "english": "this (feminine)",
+      "gender": "feminine",
+      "partOfSpeech": "pronoun",
+      "example": {
+        "arabic": "هذه طالبة",
+        "harakat": "هَذِهِ طَالِبَةٌ",
+        "transliteration": "hādhihi ṭālibatun",
+        "english": "This is a student (f.)."
+      },
+      "related": ["aby-1.u1.l01.v.hadha"],
+      "page": { "start": 7 },
+      "tags": ["demonstrative"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.ustadh",
+      "arabic": "أستاذ",
+      "harakat": "أُسْتَاذٌ",
+      "transliteration": "ustādhun",
+      "english": "teacher, professor (m.)",
+      "plural": "أَسَاتِذَةٌ",
+      "gender": "masculine",
+      "partOfSpeech": "noun",
+      "example": {
+        "arabic": "هذا أستاذ",
+        "harakat": "هَذَا أُسْتَاذٌ",
+        "transliteration": "hādhā ustādhun",
+        "english": "This is a teacher."
+      },
+      "related": ["aby-1.u1.l01.v.mudarris"],
+      "page": { "start": 8 },
+      "tags": ["people", "school"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.talib",
+      "arabic": "طالب",
+      "harakat": "طَالِبٌ",
+      "transliteration": "ṭālibun",
+      "english": "student (m.)",
+      "plural": "طُلَّابٌ",
+      "gender": "masculine",
+      "partOfSpeech": "noun",
+      "root": ["ط", "ل", "ب"],
+      "example": {
+        "arabic": "أنا طالب",
+        "harakat": "أَنَا طَالِبٌ",
+        "transliteration": "anā ṭālibun",
+        "english": "I am a student."
+      },
+      "related": ["aby-1.u1.l01.v.taliba"],
+      "page": { "start": 8 },
+      "tags": ["people", "school"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.taliba",
+      "arabic": "طالبة",
+      "harakat": "طَالِبَةٌ",
+      "transliteration": "ṭālibatun",
+      "english": "student (f.)",
+      "plural": "طَالِبَاتٌ",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "root": ["ط", "ل", "ب"],
+      "example": {
+        "arabic": "هذه طالبة",
+        "harakat": "هَذِهِ طَالِبَةٌ",
+        "transliteration": "hādhihi ṭālibatun",
+        "english": "This is a student (f.)."
+      },
+      "related": ["aby-1.u1.l01.v.talib"],
+      "page": { "start": 8 },
+      "tags": ["people", "school"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.mudarris",
+      "arabic": "مدرس",
+      "harakat": "مُدَرِّسٌ",
+      "transliteration": "mudarrisun",
+      "english": "teacher (m.)",
+      "plural": "مُدَرِّسُونَ",
+      "gender": "masculine",
+      "partOfSpeech": "noun",
+      "root": ["د", "ر", "س"],
+      "related": ["aby-1.u1.l01.v.mudarrisa", "aby-1.u1.l01.v.ustadh"],
+      "page": { "start": 9 },
+      "tags": ["people", "school"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.mudarrisa",
+      "arabic": "مدرسة",
+      "harakat": "مُدَرِّسَةٌ",
+      "transliteration": "mudarrisatun",
+      "english": "teacher (f.)",
+      "plural": "مُدَرِّسَاتٌ",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "root": ["د", "ر", "س"],
+      "related": ["aby-1.u1.l01.v.mudarris"],
+      "page": { "start": 9 },
+      "tags": ["people", "school"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.v.man",
+      "arabic": "من",
+      "harakat": "مَنْ",
+      "transliteration": "man",
+      "english": "who?",
+      "partOfSpeech": "particle",
+      "example": {
+        "arabic": "من هذا",
+        "harakat": "مَنْ هَذَا؟",
+        "transliteration": "man hādhā?",
+        "english": "Who is this?"
+      },
+      "related": [],
+      "page": { "start": 10 },
+      "tags": ["question"],
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "aby-1.u1.l01.g.pronouns",
+      "title": "أَنَا، أَنْتَ، أَنْتِ — the first pronouns",
+      "rule": "Arabic distinguishes who you are talking to: أَنْتَ addresses a man, أَنْتِ addresses a woman. أَنَا means 'I' for everyone.",
+      "explanation": [
+        "أَنَا means 'I'. It never changes, whoever is speaking.",
+        "'You' does change. Speaking to a man you say أَنْتَ, with a fatḥa on the ت. Speaking to a woman you say أَنْتِ, with a kasra.",
+        "The letters are identical — أنت — so with no harakat you cannot tell them apart on the page. In speech the difference is clear, and it matters: using أَنْتَ to a woman is a real mistake, not a small one.",
+        "A useful habit from day one: decide who you are speaking to before you open your mouth, then choose the ending."
+      ],
+      "examples": [
+        {
+          "arabic": "أنا طالب",
+          "harakat": "أَنَا طَالِبٌ",
+          "transliteration": "anā ṭālibun",
+          "english": "I am a student."
+        },
+        {
+          "arabic": "أنت أستاذ",
+          "harakat": "أَنْتَ أُسْتَاذٌ",
+          "transliteration": "anta ustādhun",
+          "english": "You are a teacher. (to a man)"
+        },
+        {
+          "arabic": "أنت طالبة",
+          "harakat": "أَنْتِ طَالِبَةٌ",
+          "transliteration": "anti ṭālibatun",
+          "english": "You are a student. (to a woman)"
+        }
+      ],
+      "pitfalls": [
+        "Using أَنْتَ when speaking to a woman.",
+        "Writing أنت without harakat in exercises where the vowel is the whole point."
+      ],
+      "prerequisites": [],
+      "page": { "start": 6 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.g.nominal-sentence",
+      "title": "The sentence with no verb",
+      "rule": "Arabic has no present-tense 'is' or 'am'. Put the two words side by side and the sentence is complete.",
+      "explanation": [
+        "In English, 'I student' is not a sentence. In Arabic, أَنَا طَالِبٌ is — and it means 'I am a student'.",
+        "This kind of sentence starts with a noun or pronoun, so it is called a nominal sentence: جُمْلَةٌ اسْمِيَّةٌ.",
+        "The second part carries تَنْوِين — the -un ending written as a doubled ḍamma, ٌ — because it is indefinite: 'a student', not 'the student'.",
+        "Do not go looking for a word to translate 'am'. There isn't one, and adding something to fill the gap is the most common beginner error in this lesson."
+      ],
+      "examples": [
+        {
+          "arabic": "أنا مدرس",
+          "harakat": "أَنَا مُدَرِّسٌ",
+          "transliteration": "anā mudarrisun",
+          "english": "I am a teacher."
+        },
+        {
+          "arabic": "هذه مدرسة",
+          "harakat": "هَذِهِ مُدَرِّسَةٌ",
+          "transliteration": "hādhihi mudarrisatun",
+          "english": "This is a teacher (f.)."
+        }
+      ],
+      "pitfalls": ["Trying to insert a word for 'is'.", "Dropping the tanwīn on the indefinite noun."],
+      "prerequisites": ["aby-1.u1.l01.g.pronouns"],
+      "page": { "start": 6, "end": 7 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.g.demonstratives",
+      "title": "هَذَا and هَذِهِ — pointing things out",
+      "rule": "Use هَذَا for a masculine noun and هَذِهِ for a feminine one. The word for 'this' must match the thing it points at.",
+      "explanation": [
+        "Every Arabic noun is either masculine or feminine. There is no neuter.",
+        "The commonest marker of a feminine noun is the ending ة, called تَاءٌ مَرْبُوطَةٌ: طَالِبٌ is a male student, طَالِبَةٌ a female one.",
+        "'This' has to agree: هَذَا طَالِبٌ but هَذِهِ طَالِبَةٌ.",
+        "Note that هَذَا is written without the long alif you can hear in it. That is a spelling quirk of a handful of very common words — learn it as a shape rather than trying to reason it out."
+      ],
+      "examples": [
+        {
+          "arabic": "هذا أستاذ",
+          "harakat": "هَذَا أُسْتَاذٌ",
+          "transliteration": "hādhā ustādhun",
+          "english": "This is a teacher."
+        },
+        {
+          "arabic": "هذه طالبة",
+          "harakat": "هَذِهِ طَالِبَةٌ",
+          "transliteration": "hādhihi ṭālibatun",
+          "english": "This is a student (f.)."
+        },
+        {
+          "arabic": "من هذه",
+          "harakat": "مَنْ هَذِهِ؟",
+          "transliteration": "man hādhihi?",
+          "english": "Who is this (f.)?"
+        }
+      ],
+      "pitfalls": [
+        "Using هَذَا with a word ending in ة.",
+        "Writing هَذَا as هاذا — the alif is not written."
+      ],
+      "prerequisites": [],
+      "page": { "start": 7 },
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "aby-1.u1.l01.c.first-meeting",
+      "title": "In the corridor",
+      "situation": "Two students meet outside the classroom on the first day of term.",
+      "participants": ["خَالِد", "مُحَمَّد"],
+      "playableRoles": ["مُحَمَّد"],
+      "page": { "start": 4, "end": 5 },
+      "sourceStatus": "placeholder",
+      "turns": [
+        {
+          "speaker": "خَالِد",
+          "arabic": "السلام عليكم",
+          "harakat": "السَّلَامُ عَلَيْكُمْ",
+          "transliteration": "as-salāmu ʿalaykum",
+          "english": "Peace be upon you."
+        },
+        {
+          "speaker": "مُحَمَّد",
+          "arabic": "وعليكم السلام",
+          "harakat": "وَعَلَيْكُمُ السَّلَامُ",
+          "transliteration": "wa-ʿalaykumu s-salām",
+          "english": "And upon you be peace."
+        },
+        {
+          "speaker": "خَالِد",
+          "arabic": "ما اسمك",
+          "harakat": "مَا اسْمُكَ؟",
+          "transliteration": "mā smuka?",
+          "english": "What is your name?"
+        },
+        {
+          "speaker": "مُحَمَّد",
+          "arabic": "اسمي محمد وأنت",
+          "harakat": "اِسْمِي مُحَمَّدٌ، وَأَنْتَ؟",
+          "transliteration": "ismī Muḥammad, wa-anta?",
+          "english": "My name is Muhammad. And you?"
+        },
+        {
+          "speaker": "خَالِد",
+          "arabic": "اسمي خالد أنا طالب",
+          "harakat": "اِسْمِي خَالِدٌ. أَنَا طَالِبٌ.",
+          "transliteration": "ismī Khālid. anā ṭālibun.",
+          "english": "My name is Khalid. I am a student."
+        },
+        {
+          "speaker": "مُحَمَّد",
+          "arabic": "أهلا وسهلا",
+          "harakat": "أَهْلًا وَسَهْلًا",
+          "transliteration": "ahlan wa-sahlan",
+          "english": "Welcome."
+        }
+      ]
+    },
+    {
+      "id": "aby-1.u1.l01.c.who-is-this",
+      "title": "Who is this?",
+      "situation": "A student points out people in the classroom to a classmate.",
+      "participants": ["فَاطِمَة", "مَرْيَم"],
+      "playableRoles": ["مَرْيَم", "فَاطِمَة"],
+      "page": { "start": 10 },
+      "sourceStatus": "placeholder",
+      "turns": [
+        {
+          "speaker": "فَاطِمَة",
+          "arabic": "صباح الخير",
+          "harakat": "صَبَاحُ الْخَيْرِ",
+          "transliteration": "ṣabāḥu l-khayr",
+          "english": "Good morning."
+        },
+        {
+          "speaker": "مَرْيَم",
+          "arabic": "صباح النور من هذا",
+          "harakat": "صَبَاحُ النُّورِ. مَنْ هَذَا؟",
+          "transliteration": "ṣabāḥu n-nūr. man hādhā?",
+          "english": "Good morning. Who is this?"
+        },
+        {
+          "speaker": "فَاطِمَة",
+          "arabic": "هذا أستاذ",
+          "harakat": "هَذَا أُسْتَاذٌ",
+          "transliteration": "hādhā ustādhun",
+          "english": "This is a teacher."
+        },
+        {
+          "speaker": "مَرْيَم",
+          "arabic": "ومن هذه",
+          "harakat": "وَمَنْ هَذِهِ؟",
+          "transliteration": "wa-man hādhihi?",
+          "english": "And who is this (f.)?"
+        },
+        {
+          "speaker": "فَاطِمَة",
+          "arabic": "هذه طالبة اسمها مريم",
+          "harakat": "هَذِهِ طَالِبَةٌ، اِسْمُهَا مَرْيَمُ",
+          "transliteration": "hādhihi ṭālibatun, ismuhā Maryam",
+          "english": "This is a student; her name is Maryam."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "aby-1.u1.l01.e.01",
+      "kind": "translate-to-arabic",
+      "skill": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Greet someone with the standard Islamic greeting.",
+      "answer": {
+        "accepted": ["السَّلَامُ عَلَيْكُمْ", "السلام عليكم"],
+        "canonical": "السَّلَامُ عَلَيْكُمْ"
+      },
+      "hints": ["It begins with the word for 'peace'.", "السَّلَامُ ..."],
+      "explanation": "السَّلَامُ عَلَيْكُمْ is used at any time of day, and the reply is always وَعَلَيْكُمُ السَّلَامُ.",
+      "targets": ["aby-1.u1.l01.v.salam"],
+      "page": { "start": 2 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.02",
+      "kind": "translate-to-english",
+      "skill": "vocabulary",
+      "difficulty": 1,
+      "prompt": "صَبَاحُ النُّورِ",
+      "answer": {
+        "accepted": ["good morning", "morning of light", "good morning (reply)"],
+        "canonical": "good morning (the reply)"
+      },
+      "hints": ["It is the answer to صَبَاحُ الْخَيْرِ."],
+      "targets": ["aby-1.u1.l01.v.sabah-nur"],
+      "page": { "start": 3 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.03",
+      "kind": "multiple-choice",
+      "skill": "grammar",
+      "difficulty": 1,
+      "prompt": "You are speaking to a woman. Which form of 'you' do you use?",
+      "options": ["أَنْتَ", "أَنْتِ", "أَنَا", "هَذَا"],
+      "correctIndex": 1,
+      "hints": ["Listen for the vowel on the final ت."],
+      "explanation": "أَنْتِ, with a kasra, addresses a woman. أَنْتَ, with a fatḥa, addresses a man.",
+      "targets": ["aby-1.u1.l01.g.pronouns", "aby-1.u1.l01.v.anti"],
+      "page": { "start": 6 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.04",
+      "kind": "fill-blank",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "___ طَالِبَةٌ  (This is a student, f.)",
+      "answer": { "accepted": ["هَذِهِ", "هذه"], "canonical": "هَذِهِ" },
+      "hints": ["Look at the ending of طَالِبَةٌ.", "The ة tells you the noun is feminine."],
+      "explanation": "طَالِبَةٌ ends in ة, so it is feminine and takes هَذِهِ.",
+      "targets": ["aby-1.u1.l01.g.demonstratives", "aby-1.u1.l01.v.hadhihi"],
+      "page": { "start": 7 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.05",
+      "kind": "fill-blank",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "هَذَا ___  (This is a teacher, m.)",
+      "answer": { "accepted": ["أُسْتَاذٌ", "أستاذ", "مُدَرِّسٌ", "مدرس"], "canonical": "أُسْتَاذٌ" },
+      "hints": ["هَذَا is masculine, so the noun must be too."],
+      "targets": ["aby-1.u1.l01.v.ustadh", "aby-1.u1.l01.g.demonstratives"],
+      "page": { "start": 8 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.06",
+      "kind": "arrange-sentence",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Arrange these words to say 'My name is Khalid'.",
+      "tokens": ["اِسْمِي", "خَالِدٌ"],
+      "hints": ["The word meaning 'my name' comes first."],
+      "targets": ["aby-1.u1.l01.v.ismi"],
+      "page": { "start": 5 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.07",
+      "kind": "arrange-sentence",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Arrange these words to say 'This is a student (f.)'.",
+      "tokens": ["هَذِهِ", "طَالِبَةٌ"],
+      "hints": ["Start with the word for 'this'."],
+      "targets": ["aby-1.u1.l01.g.demonstratives"],
+      "page": { "start": 7 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.08",
+      "kind": "match-pairs",
+      "skill": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Match each greeting with its reply.",
+      "pairs": [
+        { "left": "السَّلَامُ عَلَيْكُمْ", "right": "وَعَلَيْكُمُ السَّلَامُ" },
+        { "left": "صَبَاحُ الْخَيْرِ", "right": "صَبَاحُ النُّورِ" },
+        { "left": "مَسَاءُ الْخَيْرِ", "right": "مَسَاءُ النُّورِ" }
+      ],
+      "hints": ["Two of the replies contain the word for 'light'."],
+      "targets": ["aby-1.u1.l01.v.salam", "aby-1.u1.l01.v.sabah-khayr", "aby-1.u1.l01.v.masa-khayr"],
+      "page": { "start": 3 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.09",
+      "kind": "dialogue-response",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "مَا اسْمُكَ؟",
+      "answer": {
+        "accepted": ["اِسْمِي", "اسمي"],
+        "canonical": "اِسْمِي ..."
+      },
+      "hints": ["Begin your answer with the word for 'my name'."],
+      "explanation": "Answer مَا اسْمُكَ؟ with اِسْمِي followed by your name.",
+      "targets": ["aby-1.u1.l01.v.ismi", "aby-1.u1.l01.v.ma-ismuka"],
+      "page": { "start": 5 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.10",
+      "kind": "listen-and-type",
+      "skill": "listening",
+      "difficulty": 2,
+      "prompt": "Listen and write what you hear.",
+      "answer": { "accepted": ["أَنَا طَالِبٌ", "أنا طالب"], "canonical": "أَنَا طَالِبٌ" },
+      "hints": ["Two words. The first is a pronoun."],
+      "targets": ["aby-1.u1.l01.v.ana", "aby-1.u1.l01.v.talib"],
+      "page": { "start": 6 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.11",
+      "kind": "speak",
+      "skill": "speaking",
+      "difficulty": 2,
+      "prompt": "Say the standard greeting aloud.",
+      "target": "السَّلَامُ عَلَيْكُمْ",
+      "hints": ["The س in السَّلَامُ is doubled — hold it briefly."],
+      "targets": ["aby-1.u1.l01.v.salam"],
+      "page": { "start": 2 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l01.e.12",
+      "kind": "write",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Write two sentences introducing yourself: your name, and that you are a student.",
+      "rubric": [
+        "Uses اِسْمِي correctly to give a name.",
+        "Builds a nominal sentence with أَنَا and no word for 'am'.",
+        "Chooses طَالِبٌ or طَالِبَةٌ to match the writer.",
+        "Harakat are written on both sentences."
+      ],
+      "modelAnswer": "اِسْمِي خَالِدٌ. أَنَا طَالِبٌ.",
+      "hints": ["Start the first sentence with اِسْمِي and the second with أَنَا."],
+      "targets": ["aby-1.u1.l01.g.nominal-sentence", "aby-1.u1.l01.v.ismi"],
+      "page": { "start": 11 },
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "quiz": [
+    "aby-1.u1.l01.e.02",
+    "aby-1.u1.l01.e.03",
+    "aby-1.u1.l01.e.04",
+    "aby-1.u1.l01.e.06",
+    "aby-1.u1.l01.e.08"
+  ],
+  "homework": [
+    "aby-1.u1.l01.e.01",
+    "aby-1.u1.l01.e.05",
+    "aby-1.u1.l01.e.07",
+    "aby-1.u1.l01.e.09",
+    "aby-1.u1.l01.e.12"
+  ]
+}
