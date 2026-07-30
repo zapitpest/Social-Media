@@ -1,0 +1,571 @@
+{
+  "id": "aby-1.u1.l02",
+  "bookId": "aby-1",
+  "unitId": "aby-1.u1",
+  "chapter": "Unit 1, Lesson 2",
+  "slug": "where-are-you-from",
+  "order": 2,
+  "title": {
+    "arabic": "مِنْ أَيْنَ أَنْتَ؟",
+    "english": "Where Are You From?"
+  },
+  "pages": { "start": 12, "end": 21 },
+  "estimatedMinutes": 35,
+  "difficulty": 2,
+  "prerequisites": ["aby-1.u1.l01"],
+  "sourceStatus": "placeholder",
+  "reviewNotes": [
+    "PLACEHOLDER CONTENT. Topic and sequence follow the published scope of Book 1 Unit 1; examples and exercises are our own.",
+    "Page references are estimates and must be corrected against the physical copy during ingestion."
+  ],
+  "objectives": [
+    "Ask where someone is from and answer the question.",
+    "Name several countries in Arabic.",
+    "Form a nisba adjective from a country name to give a nationality.",
+    "Make the nisba agree with a man or a woman.",
+    "Ask about someone's nationality with مَا جِنْسِيَّتُكَ؟"
+  ],
+  "introduction": [
+    "Once you can give your name, the next question you will always be asked is where you come from: مِنْ أَيْنَ أَنْتَ؟",
+    "The answer uses مِنْ, 'from', followed by the country: أَنَا مِنْ مِصْرَ — 'I am from Egypt'.",
+    "Arabic then does something very economical. To turn a country into a nationality, you add a single ending: ـِيٌّ. مِصْر becomes مِصْرِيٌّ, 'Egyptian'. This ending is called the nisba, النِّسْبَة, and once you know it you can build dozens of words you have never been taught.",
+    "Like everything else in Arabic, the nisba agrees with the person: مِصْرِيٌّ for a man, مِصْرِيَّةٌ for a woman — you simply add the ة you met in the last lesson.",
+    "Notice how much of this lesson rests on Lesson 1. You are still building nominal sentences with no verb: أَنَا مِصْرِيٌّ is exactly the same shape as أَنَا طَالِبٌ."
+  ],
+  "vocabulary": [
+    {
+      "id": "aby-1.u1.l02.v.min",
+      "arabic": "من",
+      "harakat": "مِنْ",
+      "transliteration": "min",
+      "english": "from",
+      "partOfSpeech": "preposition",
+      "example": {
+        "arabic": "أنا من مصر",
+        "harakat": "أَنَا مِنْ مِصْرَ",
+        "transliteration": "anā min Miṣr",
+        "english": "I am from Egypt."
+      },
+      "related": ["aby-1.u1.l02.v.ayna"],
+      "page": { "start": 12 },
+      "tags": ["preposition"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.ayna",
+      "arabic": "أين",
+      "harakat": "أَيْنَ",
+      "transliteration": "ayna",
+      "english": "where?",
+      "partOfSpeech": "particle",
+      "example": {
+        "arabic": "من أين أنت",
+        "harakat": "مِنْ أَيْنَ أَنْتَ؟",
+        "transliteration": "min ayna anta?",
+        "english": "Where are you from?"
+      },
+      "related": ["aby-1.u1.l02.v.min"],
+      "page": { "start": 12 },
+      "tags": ["question"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.balad",
+      "arabic": "بلد",
+      "harakat": "بَلَدٌ",
+      "transliteration": "baladun",
+      "english": "country",
+      "plural": "بِلَادٌ",
+      "gender": "masculine",
+      "partOfSpeech": "noun",
+      "related": [],
+      "page": { "start": 13 },
+      "tags": ["places"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.misr",
+      "arabic": "مصر",
+      "harakat": "مِصْرُ",
+      "transliteration": "Miṣru",
+      "english": "Egypt",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "example": {
+        "arabic": "هذا بلد اسمه مصر",
+        "harakat": "هَذَا بَلَدٌ اسْمُهُ مِصْرُ",
+        "transliteration": "hādhā baladun ismuhu Miṣru",
+        "english": "This is a country called Egypt."
+      },
+      "related": ["aby-1.u1.l02.v.misri"],
+      "page": { "start": 13 },
+      "tags": ["country"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.misri",
+      "arabic": "مصري",
+      "harakat": "مِصْرِيٌّ",
+      "transliteration": "miṣriyyun",
+      "english": "Egyptian (m.)",
+      "plural": "مِصْرِيُّونَ",
+      "gender": "masculine",
+      "partOfSpeech": "adjective",
+      "example": {
+        "arabic": "أنا مصري",
+        "harakat": "أَنَا مِصْرِيٌّ",
+        "transliteration": "anā miṣriyyun",
+        "english": "I am Egyptian."
+      },
+      "related": ["aby-1.u1.l02.v.misr", "aby-1.u1.l02.v.misriyya"],
+      "page": { "start": 14 },
+      "tags": ["nationality"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.misriyya",
+      "arabic": "مصرية",
+      "harakat": "مِصْرِيَّةٌ",
+      "transliteration": "miṣriyyatun",
+      "english": "Egyptian (f.)",
+      "plural": "مِصْرِيَّاتٌ",
+      "gender": "feminine",
+      "partOfSpeech": "adjective",
+      "example": {
+        "arabic": "هذه طالبة مصرية",
+        "harakat": "هَذِهِ طَالِبَةٌ مِصْرِيَّةٌ",
+        "transliteration": "hādhihi ṭālibatun miṣriyyatun",
+        "english": "This is an Egyptian student (f.)."
+      },
+      "related": ["aby-1.u1.l02.v.misri"],
+      "page": { "start": 14 },
+      "tags": ["nationality"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.saudiyya",
+      "arabic": "السعودية",
+      "harakat": "السُّعُودِيَّةُ",
+      "transliteration": "as-Suʿūdiyyatu",
+      "english": "Saudi Arabia",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l02.v.saudi"],
+      "page": { "start": 13 },
+      "tags": ["country"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.saudi",
+      "arabic": "سعودي",
+      "harakat": "سُعُودِيٌّ",
+      "transliteration": "suʿūdiyyun",
+      "english": "Saudi (m.)",
+      "gender": "masculine",
+      "partOfSpeech": "adjective",
+      "example": {
+        "arabic": "خالد سعودي",
+        "harakat": "خَالِدٌ سُعُودِيٌّ",
+        "transliteration": "Khālidun suʿūdiyyun",
+        "english": "Khalid is Saudi."
+      },
+      "related": ["aby-1.u1.l02.v.saudiyya"],
+      "page": { "start": 14 },
+      "tags": ["nationality"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.turkiya",
+      "arabic": "تركيا",
+      "harakat": "تُرْكِيَا",
+      "transliteration": "Turkiyā",
+      "english": "Turkey",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l02.v.turki"],
+      "page": { "start": 13 },
+      "tags": ["country"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.turki",
+      "arabic": "تركي",
+      "harakat": "تُرْكِيٌّ",
+      "transliteration": "turkiyyun",
+      "english": "Turkish (m.)",
+      "gender": "masculine",
+      "partOfSpeech": "adjective",
+      "related": ["aby-1.u1.l02.v.turkiya"],
+      "page": { "start": 14 },
+      "tags": ["nationality"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.maliziya",
+      "arabic": "ماليزيا",
+      "harakat": "مَالِيزِيَا",
+      "transliteration": "Mālīziyā",
+      "english": "Malaysia",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l02.v.malizi"],
+      "page": { "start": 13 },
+      "tags": ["country"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.malizi",
+      "arabic": "ماليزي",
+      "harakat": "مَالِيزِيٌّ",
+      "transliteration": "mālīziyyun",
+      "english": "Malaysian (m.)",
+      "gender": "masculine",
+      "partOfSpeech": "adjective",
+      "related": ["aby-1.u1.l02.v.maliziya"],
+      "page": { "start": 14 },
+      "tags": ["nationality"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.injiltira",
+      "arabic": "إنجلترا",
+      "harakat": "إِنْجِلْتِرَا",
+      "transliteration": "Injiltirā",
+      "english": "England",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l02.v.injilizi"],
+      "page": { "start": 13 },
+      "tags": ["country"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.injilizi",
+      "arabic": "إنجليزي",
+      "harakat": "إِنْجِلِيزِيٌّ",
+      "transliteration": "injilīziyyun",
+      "english": "English (m.)",
+      "gender": "masculine",
+      "partOfSpeech": "adjective",
+      "related": ["aby-1.u1.l02.v.injiltira"],
+      "page": { "start": 14 },
+      "tags": ["nationality"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.jinsiyya",
+      "arabic": "جنسية",
+      "harakat": "جِنْسِيَّةٌ",
+      "transliteration": "jinsiyyatun",
+      "english": "nationality",
+      "plural": "جِنْسِيَّاتٌ",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "example": {
+        "arabic": "ما جنسيتك",
+        "harakat": "مَا جِنْسِيَّتُكَ؟",
+        "transliteration": "mā jinsiyyatuka?",
+        "english": "What is your nationality?"
+      },
+      "related": [],
+      "page": { "start": 16 },
+      "tags": ["nationality"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.v.ma-jinsiyyatuka",
+      "arabic": "ما جنسيتك",
+      "harakat": "مَا جِنْسِيَّتُكَ؟",
+      "transliteration": "mā jinsiyyatuka?",
+      "english": "what is your nationality? (to a man)",
+      "partOfSpeech": "phrase",
+      "related": ["aby-1.u1.l02.v.jinsiyya"],
+      "page": { "start": 16 },
+      "tags": ["question"],
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "aby-1.u1.l02.g.nisba",
+      "title": "النِّسْبَة — turning a country into a nationality",
+      "rule": "Add ـِيٌّ to a country name to make the masculine nationality, and ـِيَّةٌ to make the feminine.",
+      "explanation": [
+        "Take the country: مِصْر. Add the nisba ending: مِصْرِيٌّ — 'Egyptian'.",
+        "The ending is a long ي with a shadda on it, so it is pronounced doubled: miṣr-iyy-un, not miṣr-i.",
+        "For a woman, add ة on top of that ending: مِصْرِيَّةٌ.",
+        "If the country name ends in ا or ة, drop that ending before adding the nisba: تُرْكِيَا becomes تُرْكِيٌّ.",
+        "This is one of the most productive patterns in Arabic. Once you have it, every new country you learn gives you two new words for free."
+      ],
+      "examples": [
+        {
+          "arabic": "أنا مصري",
+          "harakat": "أَنَا مِصْرِيٌّ",
+          "transliteration": "anā miṣriyyun",
+          "english": "I am Egyptian. (m.)"
+        },
+        {
+          "arabic": "أنا مصرية",
+          "harakat": "أَنَا مِصْرِيَّةٌ",
+          "transliteration": "anā miṣriyyatun",
+          "english": "I am Egyptian. (f.)"
+        },
+        {
+          "arabic": "هذا طالب تركي",
+          "harakat": "هَذَا طَالِبٌ تُرْكِيٌّ",
+          "transliteration": "hādhā ṭālibun turkiyyun",
+          "english": "This is a Turkish student."
+        }
+      ],
+      "pitfalls": [
+        "Forgetting the shadda, which changes the pronunciation.",
+        "Keeping the ا of تُرْكِيَا when forming تُرْكِيٌّ.",
+        "Using the masculine nationality for a woman."
+      ],
+      "prerequisites": ["aby-1.u1.l01.g.demonstratives"],
+      "page": { "start": 14, "end": 15 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.g.min-ayna",
+      "title": "مِنْ أَيْنَ؟ — asking where someone is from",
+      "rule": "مِنْ أَيْنَ + pronoun asks where someone is from; answer with أَنَا مِنْ + country.",
+      "explanation": [
+        "أَيْنَ on its own means 'where'. Put مِنْ in front and you are asking about origin rather than location.",
+        "The question ends with the pronoun for the person you are addressing: مِنْ أَيْنَ أَنْتَ؟ to a man, مِنْ أَيْنَ أَنْتِ؟ to a woman.",
+        "The answer mirrors the question: أَنَا مِنْ مِصْرَ.",
+        "You can answer with a nationality instead of a country, and it means much the same thing: أَنَا مِصْرِيٌّ."
+      ],
+      "examples": [
+        {
+          "arabic": "من أين أنت",
+          "harakat": "مِنْ أَيْنَ أَنْتَ؟",
+          "transliteration": "min ayna anta?",
+          "english": "Where are you from? (to a man)"
+        },
+        {
+          "arabic": "أنا من السعودية",
+          "harakat": "أَنَا مِنَ السُّعُودِيَّةِ",
+          "transliteration": "anā mina s-Suʿūdiyyati",
+          "english": "I am from Saudi Arabia."
+        }
+      ],
+      "pitfalls": ["Answering with أَنَا مِصْرُ instead of أَنَا مِنْ مِصْرَ or أَنَا مِصْرِيٌّ."],
+      "prerequisites": ["aby-1.u1.l01.g.pronouns"],
+      "page": { "start": 12, "end": 13 },
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "aby-1.u1.l02.c.new-classmate",
+      "title": "A new classmate",
+      "situation": "Two students who have just met ask each other where they come from.",
+      "participants": ["خَالِد", "عُمَر"],
+      "playableRoles": ["عُمَر", "خَالِد"],
+      "page": { "start": 17, "end": 18 },
+      "sourceStatus": "placeholder",
+      "turns": [
+        {
+          "speaker": "خَالِد",
+          "arabic": "السلام عليكم ما اسمك",
+          "harakat": "السَّلَامُ عَلَيْكُمْ. مَا اسْمُكَ؟",
+          "transliteration": "as-salāmu ʿalaykum. mā smuka?",
+          "english": "Peace be upon you. What is your name?"
+        },
+        {
+          "speaker": "عُمَر",
+          "arabic": "وعليكم السلام اسمي عمر",
+          "harakat": "وَعَلَيْكُمُ السَّلَامُ. اِسْمِي عُمَرُ.",
+          "transliteration": "wa-ʿalaykumu s-salām. ismī ʿUmar.",
+          "english": "And upon you be peace. My name is Umar."
+        },
+        {
+          "speaker": "خَالِد",
+          "arabic": "من أين أنت يا عمر",
+          "harakat": "مِنْ أَيْنَ أَنْتَ يَا عُمَرُ؟",
+          "transliteration": "min ayna anta yā ʿUmar?",
+          "english": "Where are you from, Umar?"
+        },
+        {
+          "speaker": "عُمَر",
+          "arabic": "أنا من تركيا أنا تركي وأنت",
+          "harakat": "أَنَا مِنْ تُرْكِيَا. أَنَا تُرْكِيٌّ. وَأَنْتَ؟",
+          "transliteration": "anā min Turkiyā. anā turkiyyun. wa-anta?",
+          "english": "I am from Turkey. I am Turkish. And you?"
+        },
+        {
+          "speaker": "خَالِد",
+          "arabic": "أنا من السعودية أنا سعودي",
+          "harakat": "أَنَا مِنَ السُّعُودِيَّةِ. أَنَا سُعُودِيٌّ.",
+          "transliteration": "anā mina s-Suʿūdiyyati. anā suʿūdiyyun.",
+          "english": "I am from Saudi Arabia. I am Saudi."
+        },
+        {
+          "speaker": "عُمَر",
+          "arabic": "أهلا وسهلا",
+          "harakat": "أَهْلًا وَسَهْلًا",
+          "transliteration": "ahlan wa-sahlan",
+          "english": "Welcome."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "aby-1.u1.l02.e.01",
+      "kind": "translate-to-arabic",
+      "skill": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Ask a man where he is from.",
+      "answer": {
+        "accepted": ["مِنْ أَيْنَ أَنْتَ؟", "من أين أنت", "مِنْ أَيْنَ أَنْتَ"],
+        "canonical": "مِنْ أَيْنَ أَنْتَ؟"
+      },
+      "hints": ["Start with the word for 'from'.", "مِنْ أَيْنَ ..."],
+      "targets": ["aby-1.u1.l02.g.min-ayna"],
+      "page": { "start": 12 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.02",
+      "kind": "multiple-choice",
+      "skill": "grammar",
+      "difficulty": 2,
+      "prompt": "Which is the correct nationality for a woman from Egypt?",
+      "options": ["مِصْرِيٌّ", "مِصْرِيَّةٌ", "مِصْرُ", "مِصْرِيُّونَ"],
+      "correctIndex": 1,
+      "hints": ["The feminine ending you met in Lesson 1 goes on the end."],
+      "explanation": "Add ة to the masculine nisba: مِصْرِيٌّ becomes مِصْرِيَّةٌ.",
+      "targets": ["aby-1.u1.l02.g.nisba", "aby-1.u1.l02.v.misriyya"],
+      "page": { "start": 14 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.03",
+      "kind": "fill-blank",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "أَنَا مِنْ تُرْكِيَا. أَنَا ___ .",
+      "answer": { "accepted": ["تُرْكِيٌّ", "تركي", "تُرْكِيَّةٌ", "تركية"], "canonical": "تُرْكِيٌّ" },
+      "hints": ["Drop the ا of تُرْكِيَا, then add the nisba ending."],
+      "explanation": "تُرْكِيَا loses its final ا before the nisba ending: تُرْكِيٌّ.",
+      "targets": ["aby-1.u1.l02.g.nisba", "aby-1.u1.l02.v.turki"],
+      "page": { "start": 15 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.04",
+      "kind": "match-pairs",
+      "skill": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Match each country with its nationality.",
+      "pairs": [
+        { "left": "مِصْرُ", "right": "مِصْرِيٌّ" },
+        { "left": "السُّعُودِيَّةُ", "right": "سُعُودِيٌّ" },
+        { "left": "تُرْكِيَا", "right": "تُرْكِيٌّ" },
+        { "left": "مَالِيزِيَا", "right": "مَالِيزِيٌّ" }
+      ],
+      "hints": ["Every nationality ends in the same two-letter pattern."],
+      "targets": ["aby-1.u1.l02.g.nisba"],
+      "page": { "start": 15 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.05",
+      "kind": "arrange-sentence",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Arrange these words to say 'This is a Turkish student'.",
+      "tokens": ["هَذَا", "طَالِبٌ", "تُرْكِيٌّ"],
+      "hints": ["In Arabic the adjective comes after the noun, not before it."],
+      "explanation": "Arabic puts the adjective after the noun: طَالِبٌ تُرْكِيٌّ, literally 'a student, a Turkish one'.",
+      "targets": ["aby-1.u1.l02.g.nisba", "aby-1.u1.l01.g.demonstratives"],
+      "page": { "start": 16 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.06",
+      "kind": "translate-to-english",
+      "skill": "reading",
+      "difficulty": 2,
+      "prompt": "مَا جِنْسِيَّتُكَ؟",
+      "answer": {
+        "accepted": ["what is your nationality?", "what is your nationality", "what's your nationality"],
+        "canonical": "What is your nationality?"
+      },
+      "hints": ["جِنْسِيَّةٌ is the noun; the ـُكَ on the end means 'your'."],
+      "targets": ["aby-1.u1.l02.v.ma-jinsiyyatuka"],
+      "page": { "start": 16 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.07",
+      "kind": "dialogue-response",
+      "skill": "speaking",
+      "difficulty": 3,
+      "prompt": "مِنْ أَيْنَ أَنْتَ؟",
+      "answer": { "accepted": ["أَنَا مِنْ", "أنا من"], "canonical": "أَنَا مِنْ ..." },
+      "hints": ["Mirror the question: it used مِنْ, so your answer should too."],
+      "targets": ["aby-1.u1.l02.g.min-ayna"],
+      "page": { "start": 17 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.08",
+      "kind": "listen-and-type",
+      "skill": "listening",
+      "difficulty": 3,
+      "prompt": "Listen and write what you hear.",
+      "answer": { "accepted": ["أَنَا مِصْرِيٌّ", "أنا مصري"], "canonical": "أَنَا مِصْرِيٌّ" },
+      "hints": ["Listen for the doubled ي at the end of the second word."],
+      "targets": ["aby-1.u1.l02.v.misri"],
+      "page": { "start": 14 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.09",
+      "kind": "speak",
+      "skill": "speaking",
+      "difficulty": 3,
+      "prompt": "Say aloud where you are from, using a country from this lesson.",
+      "target": "أَنَا مِنْ مِصْرَ",
+      "hints": ["مِنْ is short — do not stretch the ي sound."],
+      "targets": ["aby-1.u1.l02.g.min-ayna"],
+      "page": { "start": 17 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l02.e.10",
+      "kind": "write",
+      "skill": "writing",
+      "difficulty": 3,
+      "prompt": "Write three sentences: your name, where you are from, and your nationality.",
+      "rubric": [
+        "Uses اِسْمِي to give a name.",
+        "Uses أَنَا مِنْ followed by a country.",
+        "Forms the nisba correctly, with the shadda written.",
+        "Chooses masculine or feminine forms consistently throughout.",
+        "Harakat are written on all three sentences."
+      ],
+      "modelAnswer": "اِسْمِي عُمَرُ. أَنَا مِنْ تُرْكِيَا. أَنَا تُرْكِيٌّ.",
+      "hints": ["Use the dialogue from this lesson as your model."],
+      "targets": ["aby-1.u1.l02.g.nisba", "aby-1.u1.l02.g.min-ayna"],
+      "page": { "start": 20 },
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "quiz": [
+    "aby-1.u1.l02.e.02",
+    "aby-1.u1.l02.e.03",
+    "aby-1.u1.l02.e.04",
+    "aby-1.u1.l02.e.05",
+    "aby-1.u1.l02.e.06"
+  ],
+  "homework": [
+    "aby-1.u1.l02.e.01",
+    "aby-1.u1.l02.e.07",
+    "aby-1.u1.l02.e.08",
+    "aby-1.u1.l02.e.10"
+  ]
+}

@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens.
+ *
+ * The palette is warm and low-contrast rather than the saturated primaries
+ * language apps usually reach for: students sit with this screen for forty
+ * minutes at a time, often in the evening, and a page that shouts is a page
+ * they close. Accent colour is spent almost entirely on progress and
+ * correctness, so those readings stay legible at a glance.
+ */
+@theme {
+  --color-ink-50: oklch(0.985 0.003 90);
+  --color-ink-100: oklch(0.96 0.005 90);
+  --color-ink-200: oklch(0.91 0.008 90);
+  --color-ink-300: oklch(0.83 0.01 90);
+  --color-ink-400: oklch(0.68 0.012 90);
+  --color-ink-500: oklch(0.55 0.014 90);
+  --color-ink-600: oklch(0.44 0.014 90);
+  --color-ink-700: oklch(0.35 0.013 90);
+  --color-ink-800: oklch(0.26 0.011 90);
+  --color-ink-900: oklch(0.19 0.009 90);
+  --color-ink-950: oklch(0.13 0.008 90);
+
+  /* Deep teal — the "learning" accent. */
+  --color-accent-50: oklch(0.97 0.02 190);
+  --color-accent-100: oklch(0.93 0.04 190);
+  --color-accent-300: oklch(0.8 0.09 190);
+  --color-accent-500: oklch(0.62 0.11 190);
+  --color-accent-600: oklch(0.54 0.11 190);
+  --color-accent-700: oklch(0.45 0.09 190);
+  --color-accent-900: oklch(0.3 0.06 190);
+
+  /* Warm gold — streaks, XP, mastery. */
+  --color-gold-100: oklch(0.95 0.05 80);
+  --color-gold-400: oklch(0.8 0.13 80);
+  --color-gold-600: oklch(0.65 0.14 75);
+
+  --color-success-100: oklch(0.94 0.05 150);
+  --color-success-500: oklch(0.65 0.14 150);
+  --color-success-700: oklch(0.48 0.12 150);
+
+  /* "Nearly there" — deliberately not red. Feedback names a gap, not a failure. */
+  --color-nearly-100: oklch(0.95 0.06 70);
+  --color-nearly-500: oklch(0.72 0.14 60);
+  --color-nearly-700: oklch(0.52 0.13 55);
+
+  --color-alert-100: oklch(0.94 0.05 25);
+  --color-alert-500: oklch(0.62 0.17 25);
+  --color-alert-700: oklch(0.48 0.15 25);
+
+  --font-arabic: "Noto Naskh Arabic", "Amiri", "Scheherazade New", "Traditional Arabic", serif;
+
+  --radius-card: 0.875rem;
+}
+
+:root {
+  --surface: var(--color-ink-50);
+  --surface-raised: white;
+  --surface-sunken: var(--color-ink-100);
+  --border: var(--color-ink-200);
+  --text: var(--color-ink-900);
+  --text-muted: var(--color-ink-500);
+}
+
+.dark {
+  --surface: var(--color-ink-950);
+  --surface-raised: var(--color-ink-900);
+  --surface-sunken: oklch(0.16 0.008 90);
+  --border: var(--color-ink-800);
+  --text: var(--color-ink-100);
+  --text-muted: var(--color-ink-400);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--surface);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /*
+   * Arabic needs more line height and a larger optical size than Latin at the
+   * same nominal point size, or the harakat collide with the line above.
+   */
+  [lang="ar"],
+  .font-arabic {
+    font-family: var(--font-arabic);
+    line-height: 2;
+    direction: rtl;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-500);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .surface-card {
+    background-color: var(--surface-raised);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+  }
+
+  .text-muted {
+    color: var(--text-muted);
+  }
+}
+
+/* Screen-reader-only text, for labels the design carries visually. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

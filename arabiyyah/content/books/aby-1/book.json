@@ -1,0 +1,32 @@
+{
+  "id": "aby-1",
+  "title": {
+    "arabic": "العَرَبِيَّةُ بَيْنَ يَدَيْكَ",
+    "english": "Al-Arabiyyah Bayna Yadayk"
+  },
+  "volume": "Book 1",
+  "level": "beginner",
+  "publisher": "Arabic for All",
+  "edition": "Awaiting ingestion — set this from the copy being taught",
+  "totalPages": 320,
+  "units": [
+    {
+      "id": "aby-1.u1",
+      "order": 1,
+      "title": {
+        "arabic": "التَّحِيَّةُ وَالتَّعَارُف",
+        "english": "Greetings and Introductions"
+      },
+      "description": "Meeting people, giving your name, saying where you are from, and talking about your family."
+    },
+    {
+      "id": "aby-1.u2",
+      "order": 2,
+      "title": {
+        "arabic": "السَّكَنُ",
+        "english": "Housing"
+      },
+      "description": "Describing where you live, rooms, furniture and directions."
+    }
+  ]
+}

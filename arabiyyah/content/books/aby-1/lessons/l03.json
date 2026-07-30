@@ -1,0 +1,509 @@
+{
+  "id": "aby-1.u1.l03",
+  "bookId": "aby-1",
+  "unitId": "aby-1.u1",
+  "chapter": "Unit 1, Lesson 3",
+  "slug": "the-family",
+  "order": 3,
+  "title": {
+    "arabic": "الأُسْرَة",
+    "english": "The Family"
+  },
+  "pages": { "start": 22, "end": 33 },
+  "estimatedMinutes": 40,
+  "difficulty": 3,
+  "prerequisites": ["aby-1.u1.l01", "aby-1.u1.l02"],
+  "sourceStatus": "placeholder",
+  "reviewNotes": [
+    "PLACEHOLDER CONTENT. Topic and sequence follow the published scope of Book 1 Unit 1; examples and exercises are our own.",
+    "Page references are estimates and must be corrected against the physical copy during ingestion."
+  ],
+  "objectives": [
+    "Name the members of a family in Arabic.",
+    "Attach the possessive endings ـِي, ـُكَ, ـُكِ and ـُهُ to a noun.",
+    "Build a simple possessive phrase (إِضَافَة) such as أُسْرَةُ خَالِدٍ.",
+    "Describe a family member using كَبِيرٌ or صَغِيرٌ.",
+    "Introduce your own family in a few sentences."
+  ],
+  "introduction": [
+    "Family is the subject Arabic learners talk about first and most, so this lesson gives you the words and the two structures you need to use them.",
+    "The first structure is the possessive ending. Instead of a separate word for 'my', Arabic sticks an ending onto the noun: أُخْتٌ is 'a sister', أُخْتِي is 'my sister'. You have already been using this without noticing — اِسْمِي is exactly the same pattern.",
+    "The endings follow the pronouns you already know: ـِي for 'my', ـُكَ for 'your' to a man, ـُكِ for 'your' to a woman, ـُهُ for 'his', ـُهَا for 'her'.",
+    "The second structure is the إِضَافَة, where two nouns are placed together to show possession: أُسْرَةُ خَالِدٍ, 'Khalid's family'. The first noun loses its tanwīn and the second one takes a kasra.",
+    "Finally you will meet كَبِيرٌ and صَغِيرٌ — 'big' and 'small', used for age as well as size. As always, the adjective follows its noun and agrees with it: أُخْتٌ صَغِيرَةٌ."
+  ],
+  "vocabulary": [
+    {
+      "id": "aby-1.u1.l03.v.usra",
+      "arabic": "أسرة",
+      "harakat": "أُسْرَةٌ",
+      "transliteration": "usratun",
+      "english": "family",
+      "plural": "أُسَرٌ",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "example": {
+        "arabic": "هذه أسرتي",
+        "harakat": "هَذِهِ أُسْرَتِي",
+        "transliteration": "hādhihi usratī",
+        "english": "This is my family."
+      },
+      "related": [],
+      "page": { "start": 22 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.ab",
+      "arabic": "أب",
+      "harakat": "أَبٌ",
+      "transliteration": "abun",
+      "english": "father",
+      "plural": "آبَاءٌ",
+      "gender": "masculine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l03.v.umm"],
+      "page": { "start": 22 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.umm",
+      "arabic": "أم",
+      "harakat": "أُمٌّ",
+      "transliteration": "ummun",
+      "english": "mother",
+      "plural": "أُمَّهَاتٌ",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l03.v.ab"],
+      "page": { "start": 22 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.akh",
+      "arabic": "أخ",
+      "harakat": "أَخٌ",
+      "transliteration": "akhun",
+      "english": "brother",
+      "plural": "إِخْوَةٌ",
+      "gender": "masculine",
+      "partOfSpeech": "noun",
+      "example": {
+        "arabic": "هذا أخي",
+        "harakat": "هَذَا أَخِي",
+        "transliteration": "hādhā akhī",
+        "english": "This is my brother."
+      },
+      "related": ["aby-1.u1.l03.v.ukht"],
+      "page": { "start": 23 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.ukht",
+      "arabic": "أخت",
+      "harakat": "أُخْتٌ",
+      "transliteration": "ukhtun",
+      "english": "sister",
+      "plural": "أَخَوَاتٌ",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "example": {
+        "arabic": "هذه أختي",
+        "harakat": "هَذِهِ أُخْتِي",
+        "transliteration": "hādhihi ukhtī",
+        "english": "This is my sister."
+      },
+      "related": ["aby-1.u1.l03.v.akh"],
+      "page": { "start": 23 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.ibn",
+      "arabic": "ابن",
+      "harakat": "اِبْنٌ",
+      "transliteration": "ibnun",
+      "english": "son",
+      "plural": "أَبْنَاءٌ",
+      "gender": "masculine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l03.v.bint"],
+      "page": { "start": 24 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.bint",
+      "arabic": "بنت",
+      "harakat": "بِنْتٌ",
+      "transliteration": "bintun",
+      "english": "daughter, girl",
+      "plural": "بَنَاتٌ",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l03.v.ibn"],
+      "page": { "start": 24 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.jadd",
+      "arabic": "جد",
+      "harakat": "جَدٌّ",
+      "transliteration": "jaddun",
+      "english": "grandfather",
+      "plural": "أَجْدَادٌ",
+      "gender": "masculine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l03.v.jadda"],
+      "page": { "start": 24 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.jadda",
+      "arabic": "جدة",
+      "harakat": "جَدَّةٌ",
+      "transliteration": "jaddatun",
+      "english": "grandmother",
+      "plural": "جَدَّاتٌ",
+      "gender": "feminine",
+      "partOfSpeech": "noun",
+      "related": ["aby-1.u1.l03.v.jadd"],
+      "page": { "start": 24 },
+      "tags": ["family"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.kabir",
+      "arabic": "كبير",
+      "harakat": "كَبِيرٌ",
+      "transliteration": "kabīrun",
+      "english": "big, old (of a person)",
+      "gender": "masculine",
+      "partOfSpeech": "adjective",
+      "root": ["ك", "ب", "ر"],
+      "example": {
+        "arabic": "أخي كبير",
+        "harakat": "أَخِي كَبِيرٌ",
+        "transliteration": "akhī kabīrun",
+        "english": "My brother is older."
+      },
+      "related": ["aby-1.u1.l03.v.saghir"],
+      "page": { "start": 26 },
+      "tags": ["adjective"],
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.v.saghir",
+      "arabic": "صغير",
+      "harakat": "صَغِيرٌ",
+      "transliteration": "ṣaghīrun",
+      "english": "small, young",
+      "gender": "masculine",
+      "partOfSpeech": "adjective",
+      "root": ["ص", "غ", "ر"],
+      "example": {
+        "arabic": "أختي صغيرة",
+        "harakat": "أُخْتِي صَغِيرَةٌ",
+        "transliteration": "ukhtī ṣaghīratun",
+        "english": "My sister is younger."
+      },
+      "related": ["aby-1.u1.l03.v.kabir"],
+      "page": { "start": 26 },
+      "tags": ["adjective"],
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "aby-1.u1.l03.g.attached-pronouns",
+      "title": "The possessive endings — ـِي، ـُكَ، ـُكِ، ـُهُ",
+      "rule": "Arabic has no separate word for 'my' or 'your'. The ending is attached directly to the noun.",
+      "explanation": [
+        "Start from the plain noun: أُخْتٌ, 'a sister'.",
+        "Drop the tanwīn and attach the ending: أُخْتِي, 'my sister'.",
+        "The endings match the pronouns you already know — ـِي for أَنَا, ـُكَ for أَنْتَ, ـُكِ for أَنْتِ, and ـُهُ for 'his'.",
+        "You have been using this since Lesson 1: اِسْمِي is اِسْمٌ plus ـِي, and مَا اسْمُكَ؟ is the same noun with ـُكَ.",
+        "A noun carrying one of these endings is already definite — 'my sister', not 'a sister' — so it never takes tanwīn as well."
+      ],
+      "examples": [
+        {
+          "arabic": "هذه أختي",
+          "harakat": "هَذِهِ أُخْتِي",
+          "transliteration": "hādhihi ukhtī",
+          "english": "This is my sister."
+        },
+        {
+          "arabic": "ما اسم أختك",
+          "harakat": "مَا اسْمُ أُخْتِكَ؟",
+          "transliteration": "mā smu ukhtika?",
+          "english": "What is your sister's name?"
+        },
+        {
+          "arabic": "هذا أخي وهذه أمي",
+          "harakat": "هَذَا أَخِي، وَهَذِهِ أُمِّي",
+          "transliteration": "hādhā akhī, wa-hādhihi ummī",
+          "english": "This is my brother, and this is my mother."
+        }
+      ],
+      "pitfalls": [
+        "Leaving the tanwīn on: أُخْتٌي is never correct.",
+        "Using ـُكَ when speaking to a woman."
+      ],
+      "prerequisites": ["aby-1.u1.l01.g.pronouns"],
+      "page": { "start": 25 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.g.idafa",
+      "title": "الإِضَافَة — putting two nouns together",
+      "rule": "To say 'X of Y', put the two nouns side by side: the first loses its tanwīn and the second takes a kasra.",
+      "explanation": [
+        "أُسْرَةٌ is 'a family' and خَالِدٌ is 'Khalid'. Put them together and you get أُسْرَةُ خَالِدٍ — 'Khalid's family'.",
+        "The first noun never takes الـ and never takes tanwīn, even though it is definite in meaning.",
+        "The second noun takes a kasra ending: خَالِدٍ.",
+        "Nothing goes between the two words. There is no Arabic equivalent of 'of' here.",
+        "This is the same idea as the possessive endings, with a full noun in place of the ending — which is why the two are taught together."
+      ],
+      "examples": [
+        {
+          "arabic": "أسرة خالد",
+          "harakat": "أُسْرَةُ خَالِدٍ",
+          "transliteration": "usratu Khālidin",
+          "english": "Khalid's family"
+        },
+        {
+          "arabic": "اسم الطالبة",
+          "harakat": "اِسْمُ الطَّالِبَةِ",
+          "transliteration": "ismu ṭ-ṭālibati",
+          "english": "the student's name"
+        }
+      ],
+      "pitfalls": [
+        "Putting الـ on the first noun.",
+        "Leaving tanwīn on the first noun.",
+        "Inserting a word to translate 'of'."
+      ],
+      "prerequisites": ["aby-1.u1.l03.g.attached-pronouns"],
+      "page": { "start": 27, "end": 28 },
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "aby-1.u1.l03.c.family-photo",
+      "title": "The family photograph",
+      "situation": "A student shows a classmate a photograph of her family.",
+      "participants": ["مَرْيَم", "فَاطِمَة"],
+      "playableRoles": ["فَاطِمَة", "مَرْيَم"],
+      "page": { "start": 29, "end": 30 },
+      "sourceStatus": "placeholder",
+      "turns": [
+        {
+          "speaker": "فَاطِمَة",
+          "arabic": "من هذه",
+          "harakat": "مَنْ هَذِهِ؟",
+          "transliteration": "man hādhihi?",
+          "english": "Who is this?"
+        },
+        {
+          "speaker": "مَرْيَم",
+          "arabic": "هذه أمي",
+          "harakat": "هَذِهِ أُمِّي",
+          "transliteration": "hādhihi ummī",
+          "english": "This is my mother."
+        },
+        {
+          "speaker": "فَاطِمَة",
+          "arabic": "ومن هذا",
+          "harakat": "وَمَنْ هَذَا؟",
+          "transliteration": "wa-man hādhā?",
+          "english": "And who is this?"
+        },
+        {
+          "speaker": "مَرْيَم",
+          "arabic": "هذا أخي وهو طالب",
+          "harakat": "هَذَا أَخِي، وَهُوَ طَالِبٌ",
+          "transliteration": "hādhā akhī, wa-huwa ṭālibun",
+          "english": "This is my brother, and he is a student."
+        },
+        {
+          "speaker": "فَاطِمَة",
+          "arabic": "هل أخوك كبير",
+          "harakat": "أَخُوكِ كَبِيرٌ؟",
+          "transliteration": "akhūki kabīrun?",
+          "english": "Is your brother older?"
+        },
+        {
+          "speaker": "مَرْيَم",
+          "arabic": "نعم هو كبير وأختي صغيرة",
+          "harakat": "نَعَمْ، هُوَ كَبِيرٌ، وَأُخْتِي صَغِيرَةٌ",
+          "transliteration": "naʿam, huwa kabīrun, wa-ukhtī ṣaghīratun",
+          "english": "Yes, he is older, and my sister is younger."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "aby-1.u1.l03.e.01",
+      "kind": "translate-to-arabic",
+      "skill": "vocabulary",
+      "difficulty": 2,
+      "prompt": "my sister",
+      "answer": { "accepted": ["أُخْتِي", "أختي"], "canonical": "أُخْتِي" },
+      "hints": ["Start from أُخْتٌ.", "Drop the tanwīn and add the ending for 'my'."],
+      "targets": ["aby-1.u1.l03.g.attached-pronouns", "aby-1.u1.l03.v.ukht"],
+      "page": { "start": 25 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.02",
+      "kind": "fill-blank",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "هَذَا ___ ، وَهُوَ طَالِبٌ.  (This is my brother, and he is a student.)",
+      "answer": { "accepted": ["أَخِي", "أخي"], "canonical": "أَخِي" },
+      "hints": ["The word for 'brother' with the ending for 'my'."],
+      "targets": ["aby-1.u1.l03.g.attached-pronouns", "aby-1.u1.l03.v.akh"],
+      "page": { "start": 25 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.03",
+      "kind": "multiple-choice",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Which is the correct way to say 'Khalid's family'?",
+      "options": ["الأُسْرَةُ خَالِدٍ", "أُسْرَةٌ خَالِدٍ", "أُسْرَةُ خَالِدٍ", "أُسْرَةُ الخَالِدُ"],
+      "correctIndex": 2,
+      "hints": ["The first noun takes neither الـ nor tanwīn."],
+      "explanation": "In an إِضَافَة the first noun drops both الـ and tanwīn, and the second takes a kasra: أُسْرَةُ خَالِدٍ.",
+      "targets": ["aby-1.u1.l03.g.idafa"],
+      "page": { "start": 27 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.04",
+      "kind": "match-pairs",
+      "skill": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Match each Arabic word with its English meaning.",
+      "pairs": [
+        { "left": "أَبٌ", "right": "father" },
+        { "left": "أُمٌّ", "right": "mother" },
+        { "left": "أَخٌ", "right": "brother" },
+        { "left": "أُخْتٌ", "right": "sister" },
+        { "left": "جَدٌّ", "right": "grandfather" }
+      ],
+      "hints": ["Two of these differ only by their first vowel."],
+      "targets": ["aby-1.u1.l03.v.ab", "aby-1.u1.l03.v.umm", "aby-1.u1.l03.v.akh"],
+      "page": { "start": 23 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.05",
+      "kind": "arrange-sentence",
+      "skill": "grammar",
+      "difficulty": 3,
+      "prompt": "Arrange these words to say 'My sister is young'.",
+      "tokens": ["أُخْتِي", "صَغِيرَةٌ"],
+      "hints": ["The noun comes first, then the adjective."],
+      "explanation": "The adjective follows the noun and agrees with it — أُخْتِي is feminine, so صَغِيرَةٌ takes ة.",
+      "targets": ["aby-1.u1.l03.v.saghir", "aby-1.u1.l03.g.attached-pronouns"],
+      "page": { "start": 26 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.06",
+      "kind": "translate-to-english",
+      "skill": "reading",
+      "difficulty": 3,
+      "prompt": "هَذِهِ أُسْرَتِي، وَهَذَا أَخِي الصَّغِيرُ",
+      "answer": {
+        "accepted": [
+          "this is my family, and this is my younger brother",
+          "this is my family and this is my little brother",
+          "this is my family, and this is my small brother"
+        ],
+        "canonical": "This is my family, and this is my younger brother."
+      },
+      "hints": ["Two sentences joined by وَ."],
+      "targets": ["aby-1.u1.l03.v.usra", "aby-1.u1.l03.v.akh"],
+      "page": { "start": 30 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.07",
+      "kind": "dialogue-response",
+      "skill": "speaking",
+      "difficulty": 3,
+      "prompt": "مَنْ هَذِهِ؟",
+      "answer": { "accepted": ["هَذِهِ", "هذه"], "canonical": "هَذِهِ أُمِّي" },
+      "hints": ["Answer with هَذِهِ and a family member."],
+      "targets": ["aby-1.u1.l01.g.demonstratives", "aby-1.u1.l03.v.umm"],
+      "page": { "start": 29 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.08",
+      "kind": "listen-and-type",
+      "skill": "listening",
+      "difficulty": 3,
+      "prompt": "Listen and write what you hear.",
+      "answer": { "accepted": ["هَذِهِ أُخْتِي", "هذه أختي"], "canonical": "هَذِهِ أُخْتِي" },
+      "hints": ["Two words. The first is a demonstrative."],
+      "targets": ["aby-1.u1.l03.v.ukht"],
+      "page": { "start": 23 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.09",
+      "kind": "speak",
+      "skill": "speaking",
+      "difficulty": 3,
+      "prompt": "Introduce your brother aloud.",
+      "target": "هَذَا أَخِي",
+      "hints": ["The خ is pronounced at the back of the throat, not like an English k."],
+      "targets": ["aby-1.u1.l03.v.akh"],
+      "page": { "start": 23 },
+      "sourceStatus": "placeholder"
+    },
+    {
+      "id": "aby-1.u1.l03.e.10",
+      "kind": "write",
+      "skill": "writing",
+      "difficulty": 4,
+      "prompt": "Write four sentences introducing your family. Mention at least three people and say whether one of them is older or younger.",
+      "rubric": [
+        "Uses at least three family words from this lesson.",
+        "Attaches the possessive ending ـِي correctly, with no tanwīn left on the noun.",
+        "Uses هَذَا and هَذِهِ correctly for the gender of each person.",
+        "Uses كَبِيرٌ or صَغِيرٌ with the correct agreement.",
+        "Harakat are written throughout."
+      ],
+      "modelAnswer": "هَذِهِ أُسْرَتِي. هَذَا أَبِي، وَهَذِهِ أُمِّي. هَذَا أَخِي، وَهُوَ كَبِيرٌ. وَهَذِهِ أُخْتِي، وَهِيَ صَغِيرَةٌ.",
+      "hints": ["Follow the shape of the dialogue in this lesson, sentence by sentence."],
+      "targets": ["aby-1.u1.l03.g.attached-pronouns", "aby-1.u1.l03.v.usra"],
+      "page": { "start": 32 },
+      "sourceStatus": "placeholder"
+    }
+  ],
+  "quiz": [
+    "aby-1.u1.l03.e.02",
+    "aby-1.u1.l03.e.03",
+    "aby-1.u1.l03.e.04",
+    "aby-1.u1.l03.e.05",
+    "aby-1.u1.l03.e.06"
+  ],
+  "homework": [
+    "aby-1.u1.l03.e.01",
+    "aby-1.u1.l03.e.07",
+    "aby-1.u1.l03.e.08",
+    "aby-1.u1.l03.e.10"
+  ]
+}

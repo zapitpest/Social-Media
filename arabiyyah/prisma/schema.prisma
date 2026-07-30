@@ -1,0 +1,492 @@
+// Arabiyyah data model.
+//
+// A deliberate split runs through this schema: the *curriculum* lives in
+// version-controlled JSON under `content/`, and the database holds only what a
+// student or teacher does with it. Curriculum objects are therefore referenced
+// by their stable string ids (`lessonId`, `itemId`) rather than by foreign key.
+//
+// The tradeoff is that the database cannot enforce those references. It buys
+// something worth more: the book and the code ship together, curriculum changes
+// are reviewable pull requests, and a content fix cannot be applied to
+// production without passing validation in CI.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ---------------------------------------------------------------------------
+// Identity
+// ---------------------------------------------------------------------------
+
+enum Role {
+  STUDENT
+  TEACHER
+  PARENT
+  ADMIN
+}
+
+model User {
+  // Mirrors the Supabase `auth.users` id.
+  id        String   @id @db.Uuid
+  email     String   @unique
+  role      Role     @default(STUDENT)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  profile          Profile?
+  progress         Progress[]
+  attempts         Attempt[]
+  mastery          Mastery[]
+  flashcards       Flashcard[]
+  bookmarks        Bookmark[]
+  speechAttempts   SpeechAttempt[]
+  tutorSessions    TutorSession[]
+  submissions      Submission[]
+  enrollments      Enrollment[]
+  taughtClasses    Class[]           @relation("ClassTeacher")
+  xpEvents         XpLedger[]
+  achievements     UserAchievement[]
+  observedChildren ParentLink[]      @relation("ParentToChild")
+  observingParents ParentLink[]      @relation("ChildToParent")
+
+  @@index([role])
+}
+
+model Profile {
+  id          String  @id @default(cuid())
+  userId      String  @unique @db.Uuid
+  displayName String
+  avatarUrl   String?
+  timeZone    String  @default("UTC")
+  // Interface language for scaffolding text. Arabic content is never translated away.
+  uiLanguage  String  @default("en")
+
+  // Gamification totals, denormalised from XpLedger for cheap dashboard reads.
+  totalXp       Int @default(0)
+  coins         Int @default(0)
+  currentStreak Int @default(0)
+  longestStreak Int @default(0)
+  streakFreezes Int @default(0)
+
+  lastStudyDay DateTime? @db.Date
+
+  // Accessibility and study preferences.
+  showTransliteration Boolean @default(true)
+  showHarakat         Boolean @default(true)
+  dailyGoalMinutes    Int     @default(20)
+  reducedMotion       Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ParentLink {
+  id        String   @id @default(cuid())
+  parentId  String   @db.Uuid
+  childId   String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  parent User @relation("ParentToChild", fields: [parentId], references: [id], onDelete: Cascade)
+  child  User @relation("ChildToParent", fields: [childId], references: [id], onDelete: Cascade)
+
+  @@unique([parentId, childId])
+}
+
+// ---------------------------------------------------------------------------
+// Progress through the book
+// ---------------------------------------------------------------------------
+
+enum LessonStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+}
+
+/// One row per student per lesson. The student's *position* in the book is the
+/// highest `lessonOrder` with a non-NOT_STARTED row, which is what the tutor's
+/// curriculum scope is derived from.
+model Progress {
+  id          String       @id @default(cuid())
+  userId      String       @db.Uuid
+  bookId      String
+  lessonId    String
+  lessonOrder Int
+  status      LessonStatus @default(NOT_STARTED)
+
+  // Which parts of the lesson flow have been finished.
+  learnDone      Boolean @default(false)
+  vocabularyDone Boolean @default(false)
+  dialogueDone   Boolean @default(false)
+  grammarDone    Boolean @default(false)
+  writingDone    Boolean @default(false)
+  speakingDone   Boolean @default(false)
+  quizDone       Boolean @default(false)
+
+  bestQuizScore  Float?
+  secondsStudied Int       @default(0)
+  startedAt      DateTime?
+  completedAt    DateTime?
+  lastSeenAt     DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+  @@index([userId, bookId, lessonOrder])
+  @@index([userId, status])
+}
+
+// ---------------------------------------------------------------------------
+// Practice and mastery
+// ---------------------------------------------------------------------------
+
+enum PracticeContext {
+  LESSON
+  QUIZ
+  HOMEWORK
+  REVISION
+  DRILL
+  TUTOR
+  DIALOGUE
+}
+
+/// Every answer a student gives, kept in full. Aggregates are derived from this
+/// rather than the other way round, so a change to how mastery is calculated can
+/// be applied retrospectively.
+model Attempt {
+  id         String          @id @default(cuid())
+  userId     String          @db.Uuid
+  exerciseId String
+  lessonId   String
+  bookId     String
+  context    PracticeContext
+
+  response      Json
+  correct       Boolean
+  nearMiss      Boolean  @default(false)
+  score         Float
+  discrepancies String[] @default([])
+  hintsUsed     Int      @default(0)
+  responseMs    Int?
+  feedback      String?
+
+  // Set when an AI marked the answer and a human should confirm it.
+  needsReview  Boolean @default(false)
+  reviewReason String?
+
+  submissionId String?
+  createdAt    DateTime @default(now())
+
+  user       User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  submission Submission? @relation(fields: [submissionId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([userId, exerciseId])
+  @@index([userId, lessonId])
+  @@index([submissionId])
+}
+
+enum MasteryItemType {
+  VOCABULARY
+  GRAMMAR
+}
+
+/// Spaced-repetition state for a single vocabulary item or grammar rule.
+/// Mirrors `lib/srs/sm2.ts`; the algorithm is the source of truth for the maths.
+model Mastery {
+  id       String          @id @default(cuid())
+  userId   String          @db.Uuid
+  itemId   String
+  itemType MasteryItemType
+  lessonId String
+  bookId   String
+
+  repetitions    Int       @default(0)
+  intervalDays   Int       @default(0)
+  easeFactor     Float     @default(2.5)
+  lapses         Int       @default(0)
+  dueAt          DateTime  @default(now())
+  lastReviewedAt DateTime?
+
+  attempts        Int       @default(0)
+  correct         Int       @default(0)
+  lastIncorrectAt DateTime?
+
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, itemId])
+  @@index([userId, dueAt])
+  @@index([userId, itemType])
+}
+
+/// Student-owned flashcard state: favourites, "hard" marks, personal notes.
+/// Separate from Mastery because it is a student's *opinion* of an item, which
+/// the scheduler respects but does not derive from.
+model Flashcard {
+  id       String @id @default(cuid())
+  userId   String @db.Uuid
+  itemId   String
+  lessonId String
+
+  favourite Boolean @default(false)
+  difficult Boolean @default(false)
+  note      String?
+
+  /// Storage path of the student's own recording of the word.
+  recordingPath String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, itemId])
+  @@index([userId, favourite])
+}
+
+model Bookmark {
+  id        String   @id @default(cuid())
+  userId    String   @db.Uuid
+  /// Any curriculum entity id — lesson, vocabulary, grammar, conversation.
+  targetId  String
+  label     String?
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, targetId])
+}
+
+// ---------------------------------------------------------------------------
+// Speaking
+// ---------------------------------------------------------------------------
+
+model SpeechAttempt {
+  id         String  @id @default(cuid())
+  userId     String  @db.Uuid
+  exerciseId String?
+  itemId     String?
+  lessonId   String
+
+  target     String
+  transcript String
+  audioPath  String?
+
+  accuracy     Float
+  fluency      Float
+  confidence   Float
+  missedSounds String[] @default([])
+  feedback     String
+
+  needsReview Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, lessonId])
+  @@index([userId, createdAt])
+}
+
+// ---------------------------------------------------------------------------
+// AI tutor
+// ---------------------------------------------------------------------------
+
+enum TutorMode {
+  TUTOR
+  DIALOGUE
+  DRILL
+  REVISION
+  EXPLAIN
+}
+
+model TutorSession {
+  id       String    @id @default(cuid())
+  userId   String    @db.Uuid
+  bookId   String
+  lessonId String
+  mode     TutorMode
+
+  /// Snapshot of the lesson order at session start, so a transcript can be
+  /// re-read later with the boundary that actually applied at the time.
+  lessonOrder Int
+
+  startedAt DateTime  @default(now())
+  endedAt   DateTime?
+
+  user     User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages TutorMessage[]
+
+  @@index([userId, startedAt])
+}
+
+model TutorMessage {
+  id        String @id @default(cuid())
+  sessionId String
+  role      String // "user" | "assistant"
+  content   String
+
+  /// Set when the guard rejected or flagged this turn.
+  guardVerdict String?
+  unknownWords String[] @default([])
+
+  createdAt DateTime @default(now())
+
+  session TutorSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, createdAt])
+}
+
+/// Guard trips and self-flagged uncertainty, queued for a curriculum reviewer.
+/// These are a content signal as much as a model one — a word the tutor keeps
+/// reaching for is often a word the lesson genuinely needs.
+model ReviewFlag {
+  id           String   @id @default(cuid())
+  reason       String
+  unknownWords String[] @default([])
+  excerpt      String
+  lessonId     String?
+  resolved     Boolean  @default(false)
+  createdAt    DateTime @default(now())
+
+  @@index([resolved, createdAt])
+}
+
+// ---------------------------------------------------------------------------
+// Classrooms
+// ---------------------------------------------------------------------------
+
+model Class {
+  id        String   @id @default(cuid())
+  teacherId String   @db.Uuid
+  name      String
+  bookId    String
+  /// Short code students use to join.
+  joinCode  String   @unique
+  archived  Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  teacher     User         @relation("ClassTeacher", fields: [teacherId], references: [id], onDelete: Cascade)
+  enrollments Enrollment[]
+  assignments Assignment[]
+
+  @@index([teacherId, archived])
+}
+
+model Enrollment {
+  id       String   @id @default(cuid())
+  classId  String
+  userId   String   @db.Uuid
+  joinedAt DateTime @default(now())
+
+  class Class @relation(fields: [classId], references: [id], onDelete: Cascade)
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([classId, userId])
+}
+
+enum AssignmentKind {
+  LESSON
+  VOCABULARY
+  GRAMMAR
+  DIALOGUE
+  WRITING
+  EXERCISES
+}
+
+model Assignment {
+  id          String         @id @default(cuid())
+  classId     String
+  kind        AssignmentKind
+  title       String
+  /// Instructions from the teacher, shown above the task.
+  brief       String?
+  bookId      String
+  lessonId    String
+  /// Exercise ids drawn from the lesson. Empty means "the lesson's own homework set".
+  exerciseIds String[]       @default([])
+
+  dueAt     DateTime?
+  published Boolean   @default(false)
+  createdAt DateTime  @default(now())
+
+  class       Class        @relation(fields: [classId], references: [id], onDelete: Cascade)
+  submissions Submission[]
+
+  @@index([classId, dueAt])
+}
+
+enum SubmissionStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  SUBMITTED
+  MARKED
+}
+
+model Submission {
+  id           String           @id @default(cuid())
+  assignmentId String
+  userId       String           @db.Uuid
+  status       SubmissionStatus @default(NOT_STARTED)
+
+  score        Float?
+  correctCount Int      @default(0)
+  totalCount   Int      @default(0)
+  secondsSpent Int      @default(0)
+  /// Curriculum ids the student struggled with, for the teacher's weak-area view.
+  weakItemIds  String[] @default([])
+
+  /// Teacher's override of the AI mark, and their comment to the student.
+  teacherScore   Float?
+  teacherComment String?
+
+  startedAt   DateTime?
+  submittedAt DateTime?
+  markedAt    DateTime?
+
+  assignment Assignment @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  attempts   Attempt[]
+
+  @@unique([assignmentId, userId])
+  @@index([userId, status])
+}
+
+// ---------------------------------------------------------------------------
+// Gamification
+// ---------------------------------------------------------------------------
+
+model XpLedger {
+  id     String  @id @default(cuid())
+  userId String  @db.Uuid
+  amount Int
+  /// Matches `XpEventType` in lib/gamification.
+  reason String
+  /// Curriculum id the XP was earned against, where applicable.
+  itemId String?
+
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model UserAchievement {
+  id            String   @id @default(cuid())
+  userId        String   @db.Uuid
+  achievementId String
+  earnedAt      DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, achievementId])
+}
